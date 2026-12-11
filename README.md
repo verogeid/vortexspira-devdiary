@@ -7,9 +7,9 @@
 *Transformamos tu carrera con una **experiencia de inmersión sensorial hands-free**, eliminando la fricción del vídeo para que te centres en la práctica y la transformación técnica.*
 
 > ### ⚖️ Transparencia del Modelo: Software Gratuito e Iniciativa sin Ánimo de Lucro
-> * **Software propietario, distribución 100% gratuita:** **VortexSpira®** es un software comercial propietario (código cerrado para proteger su integridad e innovación), pero **se distribuye de forma totalmente gratuita, incluidas todas sus actualizaciones futuras**.
-> * **Solo se factura el contenido:** Nunca pagas por la aplicación ni por sus mejoras técnicas. Únicamente se licencian los cursos que decidas adquirir (manteniendo siempre capítulos gratuitos de prueba en todos los módulos).
-> * **Iniciativa con propósito social y sin ánimo de lucro:** Modelo blindado **sin reparto de dividendos** y con **techo salarial estricto**. Los cursos técnicos profesionales sostienen la infraestructura, mientras que la herramienta de autor se cede **gratis a asociaciones y especialistas (PT)** y los excedentes se destinan a financiar asociaciones de neurodivergencia, enfermedades neurodegenerativas y fines sociales. ➡️ [**Leer filosofía social completa**](./ABOUT.md)
+> * **Software propietario, distribución totalmente gratuita:** **VortexSpira®** es un software comercial propietario (código cerrado para proteger su integridad e innovación), pero **se distribuye de forma 100% gratuita, incluidas todas sus actualizaciones futuras**.
+> * **Solo se factura el contenido:** Nunca pagas por la aplicación ni por sus mejoras técnicas. Únicamente se licencian los contenidos —tanto cursos técnicos como pedagógicos—, manteniendo siempre capítulos gratuitos de prueba en todos los módulos.
+> * **Sostenibilidad compartida y propósito social:** **Todos los cursos** financian la infraestructura, el desarrollo de la herramienta de autor gratuita para asociaciones y especialistas (PT) y los fines sociales. Como autor del contenido, percibo un porcentaje por su creación y mantenimiento, siempre dentro de un modelo **sin reparto de dividendos y con techo salarial estricto**, destinando el resto de la recaudación institucional y todos los excedentes a asociaciones de neurodivergencia, enfermedades neurodegenerativas y fines sociales. ➡️ [**Leer filosofía social completa**](./ABOUT.md)
 
 ***
 
