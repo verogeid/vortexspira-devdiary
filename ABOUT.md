@@ -5,7 +5,7 @@
 <a id="indice"></a>
 <div align="center">
 
-[Arquitecto](#arquitecto) • [Escultor](#escultor) • [Seguridad](#seguridad) • [Educadores](#educadores) • [Freemium y Accesibilidad Económica](#freemium) • [Filosofía Social](#filosofia-social) • [Agradecimientos](#menciones)
+[Arquitecto](#arquitecto) • [Escultor](#escultor) • [Seguridad](#seguridad) • [Educadores](#educadores) • [Freemium y Accesibilidad Económica](#freemium) • [Filosofía Social](#filosofia-social) • [Agradecimientos](#menciones) • [Licencia](#licencia)
 
 </div>
 
@@ -23,6 +23,8 @@
 VortexSpira® es una plataforma creada y diseñada por **Diego González Fernández, Ingeniero de Calidad Integral**. Nació de una necesidad personal: buscaba crear un **audiolibro multilenguaje** para aprender idiomas de forma inmersiva, pero también una herramienta que se adaptara a mi "hardware" mental (pensamiento no lineal y memoria asociativa) y a mi "software" (pensamiento lateral).
 
 Esta arquitectura personal es la que condiciona mi forma de explicar y enseñar, buscando siempre el "porqué" y el "sistema" debajo de la "palabrería".
+
+> *No puedo enseñarte a que tu memoria funcione como la mía —fijada por emociones y cargada de detalle sensorial—, ni tendría sentido intentarlo; pero sí todo el método que la rodea. Todos tenemos, en mayor o menor grado, memoria asociativa, y esa sí se puede entrenar.*
 
 Mi filosofía de 'QA Holístico' se aplica a cada detalle, desde la arquitectura 'inexpugnable' de la plataforma hasta el contenido que enseña el 'porqué' antes que el 'cómo'. Mi objetivo no es enseñarte a escribir código, es enseñarte a pensar como un arquitecto.
 
@@ -133,13 +135,13 @@ Como extensión natural de nuestra herramienta de autor, la plataforma despliega
 ---
 
 <a id="freemium"></a>
-## 5. 🎁 Freemium y Accesibilidad Económica
+## 5. 🎁 Software Gratuito, Freemium y Accesibilidad Económica
 
-VortexSpira® no es un producto que compras a ciegas. Cuando esté disponible, la plataforma se instalará como una PWA (Aplicación Web Progresiva) en tu sistema. Por defecto, tendrás acceso **gratuito y permanente** a los **primeros capítulos de cada módulo, de cada curso.**
+VortexSpira® no es un producto que compras a ciegas. **La aplicación (PWA) y todas sus actualizaciones futuras se distribuyen de forma 100% gratuita**: nunca se factura el software, únicamente el contenido de los cursos que decidas desbloquear.
 
-Podrás explorar la interfaz, probar la metodología y aprender los fundamentos sin coste alguno. Cuando estés listo para convertirte en un Arquitecto, podrás adquirir la licencia para desbloquear todo el contenido (marcado con 🔒) directamente desde la plataforma.
+Por defecto, tendrás acceso **gratuito y permanente** a los **primeros capítulos de cada módulo, de cada curso.** Podrás explorar la interfaz, probar la metodología y aprender los fundamentos sin coste alguno. Cuando decidas profundizar en un curso completo, podrás adquirir la licencia de ese contenido (marcado con 🔒) directamente desde la plataforma.
 
-Además, aplicamos principios de **Equidad Económica Global**. Creemos que el talento está distribuido uniformemente, pero las oportunidades no. Por eso, nuestros precios se ajustan dinámicamente según la **Paridad de Poder Adquisitivo (PPP)** de cada región, asegurando que el esfuerzo para acceder al conocimiento de élite sea equivalente, vivas donde vivas.
+Además, aplicamos principios de **Equidad Económica Global**. Creemos que el talento está distribuido uniformemente, pero las oportunidades no. Por eso, los precios de nuestros cursos técnicos se ajustan dinámicamente según la **Paridad de Poder Adquisitivo (PPP)** de cada región, asegurando que el esfuerzo para acceder al conocimiento de élite sea equivalente, vivas donde vivas.
 
 <div align="right">
 
@@ -152,9 +154,10 @@ Además, aplicamos principios de **Equidad Económica Global**. Creemos que el t
 <a id="filosofia-social"></a>
 ## 6. ⚖️ Filosofía Social: Techo Salarial, Sin Dividendos y Alquiler Social
 
-VortexSpira® nace como un proyecto de profundo impacto social, y su modelo económico está blindado desde la raíz para garantizar que el conocimiento y los recursos no se conviertan en herramientas de especulación.
+VortexSpira® nace como una iniciativa con profundo impacto social y sin ánimo de lucro especulativo: su modelo económico está blindado desde la raíz para garantizar que el conocimiento y los recursos no se conviertan en herramientas de enriquecimiento desmedido.
 
-* **Empresa con Propósito Social y Limitación Estatutaria de Beneficios:** La plataforma no contempla el reparto de dividendos entre socios ni inversores. Todo el excedente económico tiene un destino predeterminado por diseño arquitectónico y estatutario.
+* **Sostenibilidad compartida (solo se factura el contenido):** **Todos los cursos** financian la infraestructura, la herramienta de autor gratuita para asociaciones y especialistas (PT) y los fines sociales. Como autor de los contenidos, percibo un porcentaje por su creación y mantenimiento, siempre sometido a las reglas de contención y transparencia descritas a continuación.
+* **Empresa con Propósito Social y Limitación Estatutaria de Beneficios:** La estructura no contempla el reparto de dividendos entre socios ni inversores. Todo el excedente económico tiene un destino predeterminado por diseño arquitectónico y estatutario.
 * **Techo salarial estricto:** La retribución máxima para cualquier puesto equivalente dentro de la estructura estará rigurosamente **techada al 150% del salario del sector** tecnológico para su categoría. Nadie hará fortuna a costa de la educación o la neurodivergencia.
 * **El capital humano es el recurso más importante:** Cualquier persona contratada por VortexSpira®, o por sus entidades derivadas, contará exactamente con los mismos beneficios y condiciones de bienestar. No solo debemos estar orgullosos de nuestro trabajo, sino también debidamente remunerados.
 * **Destino de los excedentes:** Los beneficios generados más allá del mantenimiento operativo se canalizarán en un orden de prioridades muy claro:
@@ -192,15 +195,14 @@ VortexSpira® nace como un proyecto de profundo impacto social, y su modelo econ
 <a id="licencia"></a>
 ## Licencia y Derechos de Uso
 
-La plataforma **VortexSpira®** es un software comercial propietario.
+La plataforma **VortexSpira®** es un **software comercial propietario de distribución gratuita**, incluidas todas sus actualizaciones futuras. **El software no tiene coste: lo único que se factura es el contenido de los cursos** que el usuario decida desbloquear.
 
 * **Copyright © 2025-26 Diego González Fernández.** Todos los derechos reservados.
-* El uso de la plataforma VortexSpira® requiere la adquisición de una **licencia válida** a través de los canales de venta autorizados (Hotmart).
-* La distribución, modificación o ingeniería inversa del software están estrictamente prohibidas sin acuerdo previo por escrito con el autor.
-* La marca VortexSpira® está registrada o en proceso de registro.
+* **Software y actualizaciones gratuitos:** La instalación, uso y evolución continua de la PWA de VortexSpira® se distribuyen de forma gratuita.
+* **Licenciamiento de contenidos:** El acceso completo al contenido de cada curso o módulo ejecutado sobre la plataforma se licencia y factura por separado bajo sus propios términos a través de los canales autorizados (Hotmart, LemonSqueezy, GumRoad y canales institucionales/solidarios para centros y asociaciones).
+* **Protección de Propiedad Intelectual:** La redistribución no autorizada, modificación o ingeniería inversa del software están estrictamente prohibidas sin acuerdo previo por escrito con el autor.
+* La marca **VortexSpira®** está registrada o en proceso de registro.
 * La creación intelectual de la plataforma está registrada en **Safe Creative** ([**🛡️ Registro de Derechos**](https://www.safecreative.org)).
-
-El **contenido de los cursos** que se ejecutan en esta plataforma se licencia por separado bajo sus propios términos al adquirir cada producto.
 
 <div align="right">
 
@@ -210,5 +212,5 @@ El **contenido de los cursos** que se ejecutan en esta plataforma se licencia po
 
 ---
 
-© 2025-2026 Diego González Fernández
+© 2025-26 Diego González Fernández
 [LinkedIn](https://www.linkedin.com/in/diego-gonzalez-fernandez)
