@@ -6,6 +6,11 @@
 
 *Transformamos tu carrera con una **experiencia de inmersión sensorial hands-free**, eliminando la fricción del vídeo para que te centres en la práctica y la transformación técnica.*
 
+> ### ⚖️ Transparencia del Modelo: Software Gratuito e Iniciativa sin Ánimo de Lucro
+> * **Software propietario, distribución 100% gratuita:** **VortexSpira®** es un software comercial propietario (código cerrado para proteger su integridad e innovación), pero **se distribuye de forma totalmente gratuita, incluidas todas sus actualizaciones futuras**.
+> * **Solo se factura el contenido:** Nunca pagas por la aplicación ni por sus mejoras técnicas. Únicamente se licencian los cursos que decidas adquirir (manteniendo siempre capítulos gratuitos de prueba en todos los módulos).
+> * **Iniciativa con propósito social y sin ánimo de lucro:** Modelo blindado **sin reparto de dividendos** y con **techo salarial estricto**. Los cursos técnicos profesionales sostienen la infraestructura, mientras que la herramienta de autor se cede **gratis a asociaciones y especialistas (PT)** y los excedentes se destinan a financiar asociaciones de neurodivergencia, enfermedades neurodegenerativas y fines sociales. ➡️ [**Leer filosofía social completa**](./ABOUT.md)
+
 ***
 
 ## **🚀 ¡Únete a la Lista de Fundadores! (Lanzamiento Q1 2027)**
